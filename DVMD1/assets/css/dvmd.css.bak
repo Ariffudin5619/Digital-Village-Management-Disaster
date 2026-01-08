@@ -1,0 +1,15 @@
+/* backup of original dvmd.css */
+body{background:#f8f9fb}
+.sidebar{padding-top:1rem}
+.card-stats{min-height:120px}
+@media (max-width:767px){
+  .sidebar{display:none}
+}
+
+/* Dashboard polish */
+.card { border-radius:12px }
+.navbar-brand { font-weight:700 }
+.badge-status { padding:.4em .6em; border-radius:.4rem; font-weight:600 }
+.badge-critical { background:#dc3545; color:#fff }
+.badge-pending { background:#ffc107; color:#212529 }
+.badge-resolved { background:#28a745; color:#fff }

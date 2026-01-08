@@ -1,0 +1,41 @@
+:root{
+  --dvmd-primary: #006d77;
+  --dvmd-accent: #ffb703;
+  --dvmd-bg: #f3f6f7;
+  --dvmd-card: #ffffff;
+  --dvmd-muted: #6c757d;
+}
+body{background:var(--dvmd-bg);color:#243b3b}
+.sidebar{padding-top:1rem}
+.card-stats{min-height:120px}
+@media (max-width:767px){
+  .sidebar{display:none}
+}
+
+/* New DVMD theme */
+.navbar-custom{background:linear-gradient(90deg,var(--dvmd-primary),#008891);box-shadow:0 6px 18px rgba(2,48,46,0.12)}
+.navbar-custom .navbar-brand{font-weight:800;color:#fff}
+.navbar-custom .nav-link{color:rgba(255,255,255,0.92)}
+.navbar-custom .nav-link.text-muted{color:rgba(255,255,255,0.6)!important}
+.card{background:var(--dvmd-card);border-radius:14px;box-shadow:0 6px 20px rgba(10,40,40,0.06)}
+.btn-primary{background:var(--dvmd-primary);border-color:var(--dvmd-primary)}
+.btn-primary:hover{background:#00585f}
+.badge-status{padding:.35em .6em;border-radius:.4rem;font-weight:700}
+.badge-critical{background:#d64545;color:#fff}
+.badge-pending{background:#ff9f1c;color:#fff}
+.badge-resolved{background:#2f9e44;color:#fff}
+
+/* map tweaks */
+#map{border-radius:10px;overflow:hidden}
+
+/* Ensure SOS nav-link keeps yellow button appearance on touch/keyboard (no mouse) */
+.navbar-custom .nav-link.btn-warning,
+.navbar-custom .nav-link.btn-warning:hover,
+.navbar-custom .nav-link.btn-warning:focus,
+.navbar-custom .nav-link.btn-warning:active {
+  background-color: #ffc107 !important;
+  border-color: #ffc107 !important;
+  color: #fff !important;
+}
+
+
